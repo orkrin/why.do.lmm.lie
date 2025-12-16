@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="Refresh" content="">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>거짓말</title>
+ <style>
+ 	.footerbox {
+    position: absolute;  
+    bottom: 0;        
+    left: 0;
+    width: 100%;        
+    height: 300px;       
+    background-color: white; 
+    z-index: 100;       
+    display: flex;
+}
+	@property --line {
+    syntax: '<percentage>';
+    initial-value: 100%;
+    inherits: false;}
+ 	a {
+		color: inherit;         
+		text-decoration: none;
+	}
+    	@font-face {
+		font-family: tfont;
+		src: url("./all/tfont.ttf") format("truetype");}
+
+	@font-face{
+		font-family: 'DH';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_three@1.0/designhouseOTFLight00.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+	}
+        body {
+        	width: auto;
+        	height: 4800px;
+            background-color: rgb(255, 253, 250 / 1.0);
+
+            background-image: 
+                linear-gradient(rgba(208, 212, 247, 0.8) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(208, 212, 247, 0.8) 1px, transparent 1px);
+            background-size: 15px 15px;
+            }
+
+		body,h1,h2,p,section{
+			margin: 0;
+			word-break: keep-all;}
+
+	h1 {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 50px; 
+    font-family: tfont;
+    font-size: clamp(65px, 8vw, 140px);
+    font-weight: 300;
+    color: blue;
+    text-decoration: underline;
+    text-decoration-color: blue;
+    text-underline-offset: 12px;
+    text-decoration-thickness: 3px;
+margin: 50px;}
+
+.numb {
+  position: absolute;
+  top: -10px;
+  right: -15px;
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 20px;
+  font-size: 12px;
+}
+
+	.boom {
+    	color: black;
+    	text-decoration: underline;
+		text-decoration-thickness: 3px;
+  		text-decoration-color: blue;
+    	--line: 100%;
+    	mask-image: linear-gradient(to bottom, #000 var(--line), transparent var(--line));
+   		 -webkit-mask-image: linear-gradient(to bottom, #000 var(--line), transparent var(--line));
+   		 mask-size: 100% 2px;
+   		 -webkit-mask-size: 100% 2px;
+   		 transition: --line 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+   		}
+   		  .boom:hover {
+	    --line: 60%;
+	    color: blue;
+	 	 }
+.bar {
+    position: fixed; 
+    top: 30px;   
+    right: 50px;  
+    z-index: 9999;
+    display: flex;
+    gap: 30px;}
+   
+.bar a {
+    text-decoration: none;
+    color: black;
+    font-family: 'DH';
+    font-weight: 800
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+
+.bar a:hover {
+    color: blue;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+	.t1 {
+		position: absolute;
+		font-family: tfont;
+		font-weight: 300;
+		transform: rotate(90deg);
+	}
+	.t2 {
+		position: absolute;
+		font-family: tfont;
+		font-weight: 300;
+	}
+	.imbox {
+		position: absolute;
+    width:750px;      
+    height: 750px;      
+    background-color: blue; 
+z-index: 0.5}
+	
+    .himg {
+    	position: absolute;
+    	z-index: 1}
+
+.tbox {width: 71%;
+	 	margin-top: 90px;
+	 	margin-left: 100px;
+	  	padding: 35px;
+	  	border: 2px solid #333;
+	  	font-family: 'DH'; 
+	  	font-size: 1rem;
+	  	font-weight: 800;
+		line-height: 1.8; 
+		z-index: 10;
+		background-color : white;
+		}
+ .ao {width: auto;
+ 	height : 2900px;
+ 	}
+
+.bbox {margin-top: 100px;
+	margin-bottom: 100px;
+    background-image: url('./lie/bgbg.png');
+    background-attachment: fixed;
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+width: 100%;      
+    height: 100vh;}
+
+    .foot {
+    	font-family: tfont;
+    	justify-content: center;
+    	align-items: center;
+    	text-align: center;
+      font-weight: 300;
+      font-size: 40px;
+    }
+
+    .jeom {
+    	display: flex;
+    	width: 1.5%;
+    	align-items: center;
+    	justify-content: center;
+    	margin: 80px auto;
+    }
+    .wht {}
+    
+    .jick {
+		width: 100%;
+		background-color: black;
+		height: 2px;
+		margin: 60px auto;
+		margin-bottom: 140px;
+	}
+
+</style>
+<body>
+	<nav class="bar">
+        <a href="index.html" class="boom">HOME</a>
+        <a href="llm.html" class="boom">LLM</a>
+        <a href="lie.html" class="boom">LIE</a>
+        <a href="why.html" class="boom">WHY</a>
+    </nav>
+
+	<div class="ao">
+	<h1>거짓말
+	</h1>
+	<section>
+	<img src="./all/dotline.svg" class="dotline" style="position: absolute; rotate: 90deg; top:1130px; left: -550px; width: 90%;">
+	</section>
+
+	<div class="t1" style="top : 550px; left: -150px; font-size: 115px;">앞서 우리는 </div>
+	<div class="t2" style="font-size: 200px; color: blue; top: 340px; left: 300px;">LLM</div>
+	<div class="t2" style="font-size: 30px;  top: 370px; left: 673px;">이 사실을 검증하는 것이 아니라,</div>
+<div class="t2" style="font-size: 70px;  top: 400px; left: 673px;">확률적으로</div>
+<div class="t2" style="font-size: 50px;  top: 470px; left: 673px; color: blue;">그럴싸한 말</div>
+<div class="t2" style="font-size: 30px;  top: 540px; left: 819px;">을 만들어내는 기계라는 점을 확인했다.</div>
+<div class="t1" style="top : 660px; left: 1150px; font-size: 30px;">그리고 이 특성은 </div>
+<div class="t2" style="font-size: 100px;  top: 780px; left: 1227px;">AI가</div>
+
+<div class="t2" style="font-size: 30px;  top: 880px; left: 1227px;">우리 삶 깊숙이 들어온 지금</div>
+<img src="./all/dotline.svg" class="dotline" style="position: absolute; rotate: 90deg; top:1691px; left: 750px; width: 90%;">
+<div class="t2" style="font-size: 60px;  top: 909px; left: 1027px;">완벽하게</div>
+<div class="t2" style="font-size: 55px;  top: 970px; left: 855px;">해결하기</div>
+<div class="t1" style="top : 1065px; left: 812px; font-size: 50px;">어려운</div>
+<div class="t2" style="font-size: 45px;  top: 1165px; left: 767px;">치명적인 문제를 <br>야기한다.</div>
+<div class="t2" style="font-size: 30px;  top: 1390px; left: 1227px;">바로</div>
+<div class="imbox" style="top: 1428px; left: 210px;"></div>
+<img src="./lie/hwan.svg" class="himg" style="width : 28%; top: 1450px; left: 370px;">
+<div class="imbox" style="top: 2108px; left: 795px;"></div>
+<img src="./lie/gak.svg" class="himg" style="width : 32%; top: 2150px; left: 910px;">
+<div class="t1" style="top : 2360px; left: 562px; font-size: 45px; color: blue;">HALLUCINATION</div>
+<div class="t2" style="font-size: 45px;  top: 2817px; left: 717px; color: blue;">환각</div>
+<div class="t2" style="font-size: 45px;  top: 2817px; left: 1454px; color: white;">이다.</div>
+</div>
+
+<div class="t1" style="margin-left: -110px; font-size: 60px; margin-top: 220px; color: blue;">그럴듯함 뒤에 숨은 거짓</div>
+<div class="tbox" style="margin-left : 255px;
+margin-top : -23px; z-index: 1;">2022년 11월, ChatGPT의 등장 이후 AI는 생각하고 진화하는 동반자로 자리 잡았다. 하지만 이 똑똑한 AI가 때로는 인간보다 더 뻔뻔하게 거짓말을 하곤 한다. </div>
+<div class="tbox" style="margin-left : 255px; margin-top: 349px; z-index: 1;">이를 전문 용어로 '환각'이라고 부르는데, 단순히 틀리는 것이 아니라 "실상은 잘못된 내용을 마치 진실인 것처럼 그럴듯하게 포장해서 말하는 것"을 의미한다. </div>
+<img src="./lie/ha.svg" style="width : 29.6%; position: absolute ; margin-left: 1040px; top: 3019px; z-index: 0.5;">
+<div class="imbox" style=" width:47%; margin-left: 255px; height: 349px; top:3030px;"></div>
+<div class="bbox"></div>
+
+
+<div class="tbox" style="width:20%"> 
+			<p class="fl">이 문제의 심각성을 보여주는 유명한 사례가 있다. <br>널리 사용되는 최신 챗봇에게 연구자 Adam Tauman Kalai가 쓴 논문의 제목을 물어보았다.</div>
+<div class="tbox" style="width:20%"> 
+			<p class="fl">챗봇은 주저하지 않고 자신 있게 세 가지의 서로 다른 논문 제목을 답변으로 내놓았다. 제목은 매우 학술적이고 전문적으로 보였다. 하지만 충격적이게도, 그중 맞는 것은 단 하나도 없었다. 심지어 해당 저자의 생일을 물어봤을 때도 챗봇은 또다시 세 가지 다른 날짜를 제시했지만, 모두 틀린 답변이었다.</div>
+
+<div class="t2" style="font-size: 45px;  top: 4649px; left: 627px; color: blue;">이처럼 AI는 '모른다'고 침묵하기보다, <br>틀린 정보라도 '확신에 찬 어조'로 거짓말을 생성해낸다. <br> <br>이것이 바로 우리가 AI의 답변을 맹신해서는<br> 안 되는 이유이자, LLM이 가진 거짓말의 본질이다.</div>
+
+
+
+<div class="footer-box">
+      
+    
+
+<img src="./all/jeom.svg" class="jeom">
+<section style="margin: 0 auto;">
+ <div class="foot">
+ 		<span style="color: blue;">LLM</span>은 
+ 		<br>
+		<span style="color: blue;">거짓말</span>을
+		<br>
+		<span style="color: blue;">왜</span> 하는가
+ </div>
+
+ <div class="foot" style="font-size: 1rem; margin-top: 30px;">COPYRIGHT © 배준서. ALL RIGHTS RESERVED. <br> 9LUCAGON@GAMIL.COM</div>
+</section>
+<img src="./all/foott.svg">
+</div>
+</body>
+</html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html>
+<head>
+		<meta http-equiv="Refresh" content="">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>왜</title>
+<style>
+	@property --line {
+    syntax: '<percentage>';
+    initial-value: 100%;
+    inherits: false;}
+ 	a {
+		color: inherit;         
+		text-decoration: none;
+	}
+	@font-face {
+		font-family: tfont;
+		src: url("./all/tfont.ttf") format("truetype");}
+
+	@font-face{
+		font-family: 'DH';
+        src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_three@1.0/designhouseOTFLight00.woff') format('woff');
+        font-weight: normal;
+        font-display: swap;
+	}
+	body,h1,h2,p,section{
+		margin: 0;
+		word-break: keep-all;
+        box-sizing: border-box;
+    }
+	body{
+		width: auto;
+		min-height: 2000px;
+		background-color: rgb(255, 253, 250 / 1.0);
+     
+	}
+
+	h1{
+
+		padding: 50px;
+		text-align: center;
+		font-family: tfont;
+		font-size: clamp(65px, 8vw, 140px);
+		font-weight: 300;
+		color: white;
+		text-decoration: underline;
+		text-decoration-color: white;
+		text-underline-offset: 12px;
+		text-decoration-thickness: 3px;
+		background-color: blue;
+	}
+	.boom {
+    	color: black;
+    	text-decoration: underline;
+		text-decoration-thickness: 3px;
+  		text-decoration-color: blue;
+    	--line: 100%;
+    	mask-image: linear-gradient(to bottom, #000 var(--line), transparent var(--line));
+   		 -webkit-mask-image: linear-gradient(to bottom, #000 var(--line), transparent var(--line));
+   		 mask-size: 100% 2px;
+   		 -webkit-mask-size: 100% 2px;
+   		 transition: --line 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+   		}
+   		  .boom:hover {
+	    --line: 60%;
+	    color: blue;
+	 	 }
+.bar {
+    position: fixed; 
+    top: 30px;   
+    right: 50px;  
+    z-index: 9999;
+    display: flex;
+    gap: 30px;}
+   
+.bar a {
+    text-decoration: none;
+    color: black;
+    font-family: 'DH';
+    font-weight: 800
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+
+.bar a:hover {
+    color: blue;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+	.good{
+		margin: 50px 0;
+		font-family: tfont;
+		font-weight: 300;
+		font-size: clamp(20px, 4vw, 40px);
+		padding-left: 100px;
+		padding-right: 70px;
+		line-height: 1.4;
+		color: black;
+	}
+    
+    .box{
+		width: 40%;
+	 	margin-top: 50px;
+	 	margin-left: 100px;
+	 	padding: 35px;
+	 	border: 2px solid #333;
+	 	font-family: 'DH'; 
+	 	font-size: 1rem;
+	 	font-weight: 800;
+		line-height: 1.8; 
+		z-index: 10;
+        background-color: white;
+	}
+
+    .testbox {
+        display: flex;
+        justify-content: center;
+        margin-top: 150px;
+        margin-bottom: 150px;
+        perspective: 1000px;
+    }
+
+    .paper {
+        position: relative;
+        width: 70%;
+        max-width: 700px;
+        background-color: white;
+        border: 3px solid black;
+        padding: 60px;
+        box-shadow: 25px 25px 0px rgba(0,0,0,0.15);
+        transform: rotate(-3deg);
+        font-family: 'DH';
+    }
+
+    .paper-header {
+        font-family: tfont;
+        font-size: 80px;
+        text-align: right;
+        border-bottom: 5px solid black;
+        margin-bottom: 50px;
+        line-height: 0.8;
+    }
+
+    .question {
+        margin-bottom: 60px;
+        font-size: 1.4rem;
+        font-weight: 800;
+        position: relative;
+    }
+
+    .q-text {
+        margin-bottom: 20px;
+        font-size: 1.6rem;
+    }
+
+    .choices {
+        list-style: none;
+        padding-left: 10px;
+    }
+    .choices li {
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        color: #555;
+    }
+    .choices li::before {
+        content: '';
+        display: inline-block;
+        width: 18px;
+        height: 18px;
+        border: 2px solid black;
+        border-radius: 50%;
+        margin-right: 15px;
+    }
+    
+
+    .bold {
+        color: blue;
+        font-weight: 900;
+        text-decoration: underline;
+    }
+
+
+    .mark {
+        position: absolute;
+        pointer-events: none; 
+        z-index: 10;
+    }
+
+    .one {
+        width: 60px;
+        height: 50px;
+        border: 4px solid blue;
+        border-radius: 50% 60% 40% 70%;
+        top: 143px;
+        left: -497px;
+        transform: rotate(-10deg);
+    }
+
+ 
+    .check {
+        width: 20px;
+        height: 40px;
+        border-bottom: 5px solid blue;
+        border-right: 5px solid blue;
+        transform: rotate(45deg);
+        left: 100px;
+        top: 300px;
+    }
+
+    .slash {
+        width: 150px;
+        height: 4px;
+        background-color: blue;
+        transform: rotate(-30deg);
+        top: 410px;
+        left: -520px;
+    }
+.t2 {
+		position: absolute;
+		font-family: tfont;
+		font-weight: 300;
+	}
+
+    .score {
+        font-family: tfont;
+        font-size: 80px;
+        color: blue;
+        border: 5px solid blue;
+        border-radius: 50%;
+        padding: 20px 10px;
+        transform: rotate(15deg);
+        top: 400px;
+        right: -500px;
+        opacity: 0.9;
+        text-align: center;
+        line-height: 1;
+        width: 150px;
+        height: 150px;
+        display: flex;
+        justify-content: center; 
+        align-items: center;
+    }
+
+
+    .jeom {
+ 	    display: flex;
+ 	    width: 1.5%;
+ 	    align-items: center;
+ 	    justify-content: center;
+ 	    margin: 100px auto 50px auto;
+    }
+    .foot {
+ 	    font-family: tfont;
+ 	    justify-content: center;
+ 	    align-items: center;
+ 	    text-align: center;
+        font-weight: 300;
+        font-size: 30px;
+        margin-bottom: 100px;
+        color: black;
+    }
+    .boxbox {width: 10vh;
+    			height: 500px}
+.jick {
+		width: 100%;
+		background-color: black;
+		height: 2px;
+		margin: 60px auto;
+		margin-bottom: 140px;
+	}
+</style>
+</head>
+<body>
+<nav class="bar">
+        <a href="index.html" class="boom">HOME</a>
+        <a href="llm.html" class="boom">LLM</a>
+        <a href="lie.html" class="boom">LIE</a>
+        <a href="why.html" class="boom">WHY</a>
+    </nav>
+    <section>
+		<h1>왜</h1>
+		<h1>거짓말 하는가?</h1>
+		<h1>왜</h1>
+		<img src="./all/dotline.svg" class="dotline">
+		<div class="good">
+            환각이 반복해서 일어나는 이유는<br> 
+            현재의 평가방식에서 <span style="color: blue;">잘못된 인센티브</span>가 설정 되었기 떄문이다.<br><br>
+            평가 자체가 직접적으로 환각을 야기하지는 않지만, 대부분의 평가는 불확실성에 대한 솔직함보다 <span style="color: blue;">추측을 장려하는 방식</span>으로 모델 성능을 측정한다.
+        </div>
+	</section>
+    
+    <div style="border-bottom: 2px dotted blue; width: 90%; margin: 50px auto;"></div>
+
+    <section>
+        <div class="box">
+            평가 자체가 직접적으로 환각을 야기하지는 않지만, 대부분의 평가는 불확실성에 대한 솔직함보다 <span style="color: blue;">추측을 장려하는 방식</span>으로 모델 성능을 측정한다.
+        </div>
+    </section>
+<
+    <div class="testbox">
+        <img src="./why/test.png" style="position: absolute; width: 80%; z-index: 0.001;">
+
+            <div class="question">
+                <div class="mark one"></div>
+                
+                <div class="t2" style="left: -460px; top: 160px">1. 이를 객관식 시험이라고 생각해보자.</div>
+                
+                
+                <ul class="t2" style="left: -460px; top: 190px;">
+                    <li>정답을 모르더라도</li>
+                    <li>과감하게 추측해서</li>
+                    <li>운이 좋다면</li>
+                    <li class="bold">정답을 맞힐 수도 있다.</li>
+                </ul>
+            </div>
+
+            <div class="question">
+                <div class="mark slash"></div>
+                
+                <div class="mark score">0점</div>
+
+                <div class="t2" style="left: -460px; top: 405px;">2. 하지만... </div>
+                <ul class="t2" style="left: -460px; top: 438px;">
+                    <li>아무런</li>
+                    <li>정답을 고르지 않고</li>
+                    <li>답안지를 비워두면</li>
+                    <li class="bold">0점이다.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+<div class="boxbox"></div>
+<img src="./all/dotline.svg" class="dotline">
+    <section>
+        <div class="box" style="margin-left: auto; margin-right: 100px; width: 50%;">
+            하나의 정답만 있는 질문의 경우 ‘정확한 응답’, ‘오류’, ‘기권’(모델이 추측의 위험을 감수하지 않음) 의 세 범주로 응답을 고려할 수 있다.<br><br>
+            <span style="color: blue;">기권은 겸손의 일환이며, 겸손은 OpenAi가 추구하는 핵심 가치 중 하나이다.</span>
+        </div>
+        
+        <div class="box" style="width: 60%;">
+            대부분의 평가에서 점수는 정확도를 기준으로 모델의 우선순위와 순위를 정하지만, <b>오류는 기권보다 더 나쁘다.</b><br>
+            틀릴지도 모르는 정보를 자신 있게 제공하는 것보다 불확실성을 표명하거나 명확한 확인을 요청하는 것이 더 낫다.
+        </div>
+        
+        <div class="box" style="margin-left: auto; margin-right: 100px;">
+            그럼에도 불구하고, 정확도만을 기준으로 하는 점수가 리더보드 및 모델 카드의 중심이기 떄문에 개발자들은 <b>기권하기보다는 답을 추측하는 모델</b>을 구축하게 된다.
+        </div>
+        <div class="box" style=" margin-right: 100px;">
+            모델이 더 발전하더라도 여전히 환각을 일으키며<br> 
+        불확실성을 인정하는 대신<br>
+        <span style="color: blue; text-decoration: underline; font-size: ;">잘못된 답변을 자신 있게 제공하는 이유</span> 중 하나가 이것이다.
+        </div>
+    </section>
+
+ 
+    <div class="jick"></div>
+
+<img src="./all/jeom.svg" class="jeom">
+<section style="margin: 0 auto;">
+ <div class="foot">
+ 		<span style="color: blue;">LLM</span>은 
+ 		<br>
+		<span style="color: blue;">거짓말</span>을
+		<br>
+		<span style="color: blue;">왜</span> 하는가
+ </div>
+
+ <div class="foot" style="font-size: 1rem; margin-top: 30px;">CCOPYRIGHT © 배준서. ALL RIGHTS RESERVED. <br> 9LUCAGON@GAMIL.COM</div>
+</section>
+<img src="./all/foott.svg">
+
+</body>
+</html>
